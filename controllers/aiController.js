@@ -18,7 +18,7 @@ const groq = new Groq({
 });
 
 const GROQ_MODEL = "openai/gpt-oss-120b";
-const DEFAULT_GEMINI_MODEL = "gemini-3.8-flash";
+const DEFAULT_GEMINI_MODEL = "gemini-3.6-flash";
 
 // ====================================================
 // GET ADMIN AI SETTINGS
