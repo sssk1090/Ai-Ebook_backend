@@ -111,11 +111,19 @@ const shouldUseGroq = (error) => {
     message.includes("high demand") ||
     message.includes("overloaded");
 
+  // Gemini location or API availability restrictions
+  const isLocationOrAccessError =
+    message.includes("user location is not supported") ||
+    message.includes("failed_precondition") ||
+    message.includes("location is not supported");
+
   return (
     isNetworkError ||
-    isRateLimitOrAvailabilityError
+    isRateLimitOrAvailabilityError ||
+    isLocationOrAccessError
   );
 };
+
 
 
 // ====================================================
